@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nam Khánh Tuyệt Vời - Voice Studio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Be Vietnam Pro & Quicksand -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sageMoss: {
+                            50: '#F7F9F4',
+                            100: '#EDF2E6',
+                            200: '#DCE5D0',
+                            300: '#B8CC9E',
+                            400: '#8FA576',
+                            500: '#6B8256',
+                            600: '#526740',
+                            700: '#3D4E2F',
+                            800: '#2E3B23',
+                        },
+                        warmCream: {
+                            50: '#FCFDF9',
+                            100: '#F6F7EE',
+                            200: '#ECEEE0',
+                            300: '#DFDEC9',
+                        },
+                        earthClay: {
+                            100: '#F2E8E3',
+                            200: '#E2CEC4',
+                            500: '#9E6B5B',
+                            600: '#855546',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Quicksand', 'Be Vietnam Pro', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            /* Nền xanh bơ matcha trầm ấm & họa tiết ngôi sao 5 cánh kem ngà xếp so le chéo giống hệt ảnh mẫu */
+            background-color: #B4C89A;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='92' height='92' viewBox='0 0 92 92'%3E%3Cg fill='%23F5F6EA' fill-opacity='0.92'%3E%3Cpath d='M23 13.5l2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.8-5.4 2.8 1-6.1-4.4-4.3 6.1-.9z' stroke='%23F5F6EA' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cpath d='M69 59.5l2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.8-5.4 2.8 1-6.1-4.4-4.3 6.1-.9z' stroke='%23F5F6EA' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 92px 92px;
+            background-repeat: repeat;
+            font-family: 'Quicksand', 'Be Vietnam Pro', sans-serif;
+            color: #3B4433;
+        }
+        /* Custom Scrollbar trầm ấm */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #E4ECD9;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #8FA576;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6B8256;
+        }
+        .cute-card {
+            background: rgba(250, 251, 245, 0.93);
+            backdrop-filter: blur(10px);
+            border: 2.5px solid #8FA576;
+            box-shadow: 0 10px 25px -5px rgba(61, 78, 47, 0.14), 0 6px 10px -6px rgba(61, 78, 47, 0.08);
+        }
+        .cute-button-primary {
+            background: linear-gradient(135deg, #5C7349 0%, #445735 100%);
+            box-shadow: 0 4px 14px 0 rgba(68, 87, 53, 0.35);
+            transition: all 0.2s ease-in-out;
+        }
+        .cute-button-primary:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #526740 0%, #3A4B2C 100%);
+            box-shadow: 0 6px 18px 0 rgba(68, 87, 53, 0.45);
+        }
+        .cute-button-secondary {
+            background: linear-gradient(135deg, #748B5E 0%, #5B7047 100%);
+            box-shadow: 0 4px 12px 0 rgba(91, 112, 71, 0.3);
+            transition: all 0.2s ease-in-out;
+        }
+        .cute-button-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px 0 rgba(91, 112, 71, 0.42);
+        }
+    </style>
+</head>
+<body class="text-[#3B4433] min-h-screen flex flex-col justify-between p-3 md:p-6">
+
+    <!-- Header Section -->
+    <header class="max-w-5xl mx-auto w-full mb-6">
+        <div class="cute-card rounded-3xl p-4 md:p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+                <div class="w-12 h-12 md:w-14 md:h-14 bg-[#E6EEDB] rounded-2xl flex items-center justify-center border-2 border-[#7E9665] text-[#4A5E39] shadow-inner">
+                    <i class="fa-solid fa-microphone-lines text-2xl md:text-3xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold text-[#3D4E2F] flex items-center gap-2 flex-wrap">
+                        Nam Khánh Tuyệt Vời 
+                        <span class="bg-[#E4ECD9] text-[#4B5F3A] text-xs px-2.5 py-1 rounded-full font-semibold border border-[#9BB082] flex items-center gap-1">
+                            <i class="fa-solid fa-star text-[10px] text-[#7D9464]"></i> Voice Studio
+                        </span>
+                    </h1>
+                    <p class="text-xs md:text-sm text-[#5D6853] font-medium">Chuyển văn bản & hình ảnh thành giọng đọc trầm ấm, chuẩn CapCut!</p>
+                </div>
+            </div>
+
+            <!-- Settings / API Modal Trigger -->
+            <button id="openApiModalBtn" class="px-4 py-2 bg-[#E6EEDB] hover:bg-[#D8E4C8] text-[#3D4E2F] font-semibold text-xs md:text-sm rounded-2xl border-2 border-[#8FA576] transition flex items-center gap-2 shadow-sm shrink-0">
+                <i class="fa-solid fa-key text-[#5C7349]"></i> Cấu hình API Key
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-5xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-6 flex-grow">
+
+        <!-- Left Column: TTS Control Panel (7 Cols) -->
+        <section class="lg:col-span-7 flex flex-col gap-5">
+            <div class="cute-card rounded-3xl p-5 md:p-6 flex flex-col gap-4">
+                
+                <!-- Text Area Input + OCR Image Upload + Quick Clear -->
+                <div>
+                    <div class="flex flex-wrap justify-between items-center gap-2 mb-2">
+                        <label for="ttsInput" class="text-xs md:text-sm font-bold text-[#3D4E2F] flex items-center gap-1.5">
+                            <i class="fa-solid fa-file-pen text-[#6B8256]"></i>
+                            <span>Kịch bản:</span>
+                            <!-- Biểu tượng mầm non hai lá vẽ nét đen mảnh giống ảnh mẫu -->
+                            <svg class="w-5 h-5 inline-block shrink-0 -mt-0.5" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mầm non">
+                                <!-- Thân mầm hơi cong nhẹ sang phải -->
+                                <path d="M18.2 19.5C18.8 21.8 19.8 24.5 20.6 26.8" stroke="#1F241B" stroke-width="1.8" stroke-linecap="round"/>
+                                <!-- Lá bên trái hơi tròn hướng lên trái -->
+                                <path d="M18.2 19.5C15.2 21.2 10.6 20.4 9.6 17.5C8.6 14.6 12.2 12.6 15.2 14.5C16.8 15.5 17.8 17.6 18.2 19.5Z" fill="#A5B865" stroke="#1F241B" stroke-width="1.8" stroke-linejoin="round"/>
+                                <!-- Lá bên phải hơi thon dài hướng lên phải -->
+                                <path d="M18.2 19.5C18.3 16.5 19.5 12.2 22.8 11.2C25.8 10.3 27.2 13.2 25.4 16.2C23.8 18.6 20.6 19.5 18.2 19.5Z" fill="#A5B865" stroke="#1F241B" stroke-width="1.8" stroke-linejoin="round"/>
+                            </svg>
+                        </label>
+
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <!-- Hidden Image File Input -->
+                            <input type="file" id="ocrImageInput" accept="image/*" class="hidden">
+                            
+                            <!-- Import Image OCR Button -->
+                            <button type="button" id="importImageBtn" class="text-[11px] md:text-xs font-bold text-[#3D4E2F] bg-[#E5EDD9] hover:bg-[#D5E2C3] px-2.5 py-1 rounded-xl border border-[#8FA576] transition flex items-center gap-1.5 shadow-sm" title="Chọn ảnh hoặc dán (Ctrl+V) ảnh chụp màn hình để trích xuất chữ">
+                                <i class="fa-solid fa-image text-[#526740]"></i>
+                                <span id="importImageBtnText">Nhập ảnh lấy chữ</span>
+                            </button>
+
+                            <!-- Character Counter -->
+                            <span id="charCounter" class="text-[11px] md:text-xs font-semibold text-[#4B5F3A] bg-[#F2F5EC] px-2.5 py-1 rounded-xl border border-[#B5C69E]">0 ký tự</span>
+
+                            <!-- Quick Clear Button -->
+                            <button type="button" id="clearTextBtn" class="text-[11px] md:text-xs font-bold text-[#7B4D3E] bg-[#F2E8E3] hover:bg-[#E7D7CF] px-2.5 py-1 rounded-xl border border-[#C9AEA2] transition flex items-center gap-1 shadow-sm" title="Xóa toàn bộ nội dung kịch bản">
+                                <i class="fa-solid fa-trash-can"></i> Xóa nhanh
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <textarea id="ttsInput" rows="6" class="w-full p-3.5 text-xs md:text-sm text-[#353E2E] bg-[#FCFDF9] border-2 border-[#9BB082] rounded-2xl focus:ring-2 focus:ring-[#6B8256] focus:border-[#5C7349] outline-none transition resize-y shadow-inner placeholder-[#8B9680]" placeholder="Nhập kịch bản tại đây hoặc bấm 'Nhập ảnh lấy chữ' / dán ảnh (Ctrl+V) để tự động trích xuất văn bản..."></textarea>
+                        
+                        <!-- Scanning Overlay when OCR is processing -->
+                        <div id="ocrOverlay" class="hidden absolute inset-0 bg-[#F7F9F4]/90 backdrop-blur-xs rounded-2xl border-2 border-dashed border-[#6B8256] flex flex-col items-center justify-center gap-2 text-[#3D4E2F] z-10">
+                            <i class="fa-solid fa-wand-magic-sparkles text-2xl animate-bounce text-[#5C7349]"></i>
+                            <span class="text-xs md:text-sm font-bold">Đang quét và trích xuất văn bản từ ảnh...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Voice Selection (7 Unique Voices) -->
+                <div>
+                    <div class="flex flex-wrap justify-between items-center gap-1 mb-2">
+                        <label class="text-xs md:text-sm font-bold text-[#3D4E2F] flex items-center gap-2">
+                            <i class="fa-solid fa-users text-[#6B8256]"></i> Chọn Giọng Đọc (7 Nhân Vật - Nghe Thử & Đổi Tên):
+                        </label>
+                    </div>
+                    
+                    <div id="voiceGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-64 overflow-y-auto pr-1">
+                        <!-- Voices dynamically generated via JS -->
+                    </div>
+                </div>
+
+                <!-- Action Button -->
+                <button id="generateBtn" class="cute-button-primary w-full py-3.5 text-[#F9FAF5] font-bold text-sm md:text-base rounded-2xl flex items-center justify-center gap-2 shadow-lg">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Tạo Giọng Nói Ngay!
+                </button>
+            </div>
+        </section>
+
+        <!-- Right Column: Player & History (5 Cols) -->
+        <section class="lg:col-span-5 flex flex-col gap-5">
+            
+            <!-- Current Audio Preview Player -->
+            <div class="cute-card rounded-3xl p-5 flex flex-col gap-3">
+                <h2 class="text-xs md:text-sm font-bold text-[#3D4E2F] flex items-center gap-2">
+                    <i class="fa-solid fa-circle-play text-[#5C7349]"></i> Bản Đọc Hiện Tại
+                </h2>
+
+                <div id="playerPlaceholder" class="py-8 flex flex-col items-center justify-center border-2 border-dashed border-[#A6BA8E] rounded-2xl bg-[#F2F6EC]/70 text-[#526740] text-center p-4">
+                    <i class="fa-solid fa-compact-disc text-3xl mb-2 animate-spin text-[#7D9464]" style="animation-duration: 8s;"></i>
+                    <p class="text-xs font-semibold">Chưa có giọng nói nào được tạo</p>
+                    <p class="text-[11px] text-[#6E7A63]">Nhập kịch bản và bấm tạo để nghe thử nhé!</p>
+                </div>
+
+                <div id="activePlayerContainer" class="hidden flex-col gap-3">
+                    <div class="p-3 bg-[#EFF4E8] rounded-2xl border border-[#A6BA8E]">
+                        <div class="flex justify-between items-center mb-1 gap-2">
+                            <span id="activeVoiceBadge" class="bg-[#9E6B5B] text-[#FCFDF9] text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0">Nữ</span>
+                            <span id="activeVoiceName" class="text-xs font-bold text-[#3D4E2F] truncate">Khánh Vy - Nữ</span>
+                        </div>
+                        <p id="activeTextPreview" class="text-xs text-[#55614B] line-clamp-2 italic">"Chuyện là hôm qua mình..."</p>
+                    </div>
+
+                    <!-- Enhanced Audio Player -->
+                    <div class="bg-[#FCFDF9] p-2.5 rounded-2xl border border-[#9BB082] shadow-inner">
+                        <audio id="mainAudioPlayer" controls class="w-full h-10 outline-none">
+                            Trình duyệt không hỗ trợ phát âm thanh.
+                        </audio>
+                    </div>
+
+                    <a id="downloadCapCutBtn" href="#" download="nam_khanh_voice.wav" class="cute-button-secondary py-2.5 px-4 text-[#F9FAF5] font-bold text-xs md:text-sm rounded-xl text-center flex items-center justify-center gap-2 shadow-md">
+                        <i class="fa-solid fa-download"></i> Tải File Âm Thanh CapCut (.WAV)
+                    </a>
+                </div>
+            </div>
+
+            <!-- History List (Auto expired in 30 minutes) -->
+            <div class="cute-card rounded-3xl p-5 flex flex-col gap-3 flex-grow">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-xs md:text-sm font-bold text-[#3D4E2F] flex items-center gap-2">
+                        <i class="fa-solid fa-clock-rotate-left text-[#5C7349]"></i> Lịch Sử Đã Tạo (Lưu 30 Phút)
+                    </h2>
+                    <span class="text-[10px] font-semibold text-[#4B5F3A] bg-[#E6EEDB] px-2 py-0.5 rounded-full border border-[#9BB082]">
+                        <i class="fa-solid fa-hourglass-half"></i> Tự xóa khi hết hạn
+                    </span>
+                </div>
+
+                <div id="historyList" class="flex flex-col gap-2.5 overflow-y-auto max-h-72 pr-1">
+                    <!-- Dynamic history items -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-5xl mx-auto w-full mt-6 text-center text-xs text-[#3D4E2F] font-semibold">
+        <p class="inline-block bg-[#F7F9F4]/80 px-4 py-1.5 rounded-full border border-[#8FA576]/60 shadow-xs">
+            Nam Khánh Tuyệt Vời Studio © 2026 - Tối Ưu Cho CapCut & TikTok Studio
+        </p>
+    </footer>
+
+    <!-- API Key Modal -->
+    <div id="apiModal" class="fixed inset-0 bg-[#252E1D]/45 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+        <div class="cute-card rounded-3xl p-6 max-w-md w-full border-3 border-[#7E9665] animate-fade-in">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-base font-bold text-[#3D4E2F] flex items-center gap-2">
+                    <i class="fa-solid fa-key text-[#5C7349]"></i> Cấu hình Gemini API Key
+                </h3>
+                <button id="closeApiModalBtn" class="text-[#78846D] hover:text-[#3D4E2F] text-lg">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Hướng dẫn các bước lấy API Key -->
+            <div class="bg-[#EFF4E8] p-3.5 rounded-2xl border border-[#A6BA8E] mb-4 text-xs text-[#435236] space-y-1.5">
+                <p class="font-bold text-[#3D4E2F]"><i class="fa-solid fa-lightbulb text-[#6B8256]"></i> Các bước dán API Key:</p>
+                <p>1. Truy cập <a href="https://aistudio.google.com/app/apikey" target="_blank" class="underline font-bold text-[#4A6734] hover:text-[#2E3B23]">Google AI Studio</a></p>
+                <p>2. Bấm <b>"Create API Key"</b> (hoặc <b>"Set up billing"</b> để nâng cấp gói trả phí không giới hạn)</p>
+                <p>3. Copy mã khóa và dán vào ô bên dưới</p>
+            </div>
+
+            <input type="password" id="customApiKey" class="w-full p-3 text-xs md:text-sm bg-[#FCFDF9] border-2 border-[#9BB082] rounded-xl mb-4 focus:ring-2 focus:ring-[#6B8256] outline-none text-[#353E2E]" placeholder="Dán Gemini API Key của bạn vào đây (AIzaSy...)">
+            <div class="flex gap-2">
+                <button id="saveApiKeyBtn" class="cute-button-primary flex-1 py-2.5 text-[#F9FAF5] font-bold text-xs md:text-sm rounded-xl">Lưu Cấu Hình</button>
+                <button id="clearApiKeyBtn" class="bg-[#E6E8DF] hover:bg-[#D7DACF] text-[#4B5443] font-bold text-xs md:text-sm px-4 py-2.5 rounded-xl border border-[#B9BEB0]">Xóa Key</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rename Character Modal (No browser prompt/alert used) -->
+    <div id="renameModal" class="fixed inset-0 bg-[#252E1D]/45 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+        <div class="cute-card rounded-3xl p-6 max-w-sm w-full border-3 border-[#7E9665]">
+            <div class="flex justify-between items-center mb-3">
+                <h3 class="text-base font-bold text-[#3D4E2F] flex items-center gap-2">
+                    <i class="fa-solid fa-pen-to-square text-[#5C7349]"></i> Đổi Tên Nhân Vật
+                </h3>
+                <button id="closeRenameModalBtn" class="text-[#78846D] hover:text-[#3D4E2F] text-lg">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p class="text-xs text-[#5D6853] mb-3">Nhập tên mới cho nhân vật giọng đọc này:</p>
+            <input type="text" id="renameVoiceInput" class="w-full p-3 text-xs md:text-sm bg-[#FCFDF9] border-2 border-[#9BB082] rounded-xl mb-4 focus:ring-2 focus:ring-[#6B8256] outline-none font-semibold text-[#353E2E]" placeholder="Ví dụ: 1. Linh Đan - Nữ (Ngọt Ngào)">
+            <div class="flex gap-2">
+                <button id="saveRenameBtn" class="cute-button-primary flex-1 py-2.5 text-[#F9FAF5] font-bold text-xs md:text-sm rounded-xl">Lưu Tên Mới</button>
+                <button id="cancelRenameBtn" class="bg-[#E6E8DF] hover:bg-[#D7DACF] text-[#4B5443] font-bold text-xs md:text-sm px-4 py-2.5 rounded-xl border border-[#B9BEB0]">Hủy</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 transform translate-y-20 opacity-0 transition-all duration-300 cute-card px-4 py-3 rounded-2xl border-2 flex items-center gap-2.5 shadow-xl text-xs md:text-sm font-bold z-50">
+        <i id="toastIcon" class="fa-solid fa-circle-check text-[#5C7349] text-lg"></i>
+        <span id="toastMsg" class="text-[#3B4433]">Thông báo ở đây</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // 7 Giọng nói Tiếng Việt người lớn, trưởng thành, dứt khoát với bộ tên mới hiện đại
+        const SAMPLE_TEXT_CUSTOM = "chuyện là thế này tao không gay nhưng có chút rung động với mới bạn trai ở lớp";
+        const CUSTOM_NAMES_STORAGE_KEY = 'namkhanh_custom_voice_names_v1';
+
+        const DEFAULT_VOICES = [
+            { id: 'Kore', name: '1. Khánh Vy - Nữ (Trưởng Thành, Dứt Khoát)', gender: 'Nữ', tag: 'Người lớn / Sâu lắng', desc: 'Giọng người lớn rõ chữ, phát âm rành rọt, tự nhiên', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user' },
+            { id: 'Puck', name: '2. Bảo Ngọc - Nữ (Thanh Tiếng, Tự Nhiên)', gender: 'Nữ', tag: 'Giọng sáng / Rõ từ', desc: 'Tông giọng nữ trưởng thành, đọc nhanh dứt khoát', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user-nurse' },
+            { id: 'Fenrir', name: '3. Minh Khôi - Nam (Trưởng Thành, Rõ Ràng)', gender: 'Nam', tag: 'Nam trầm / Dứt khoát', desc: 'Giọng nam người lớn, dứt khoát, đọc liền mạch', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user-tie' },
+            { id: 'Zephyr', name: '4. Thảo Nguyên - Nữ (Trưởng Thành, Thanh Tiếng)', gender: 'Nữ', tag: 'Chắn chắn / Tròn vành', desc: 'Giọng đọc người lớn thanh thoát, phát âm dứt khoát', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user-graduate' },
+            { id: 'Aoede', name: '5. Hạ My - Nữ (Người Lớn, Nhịp Nhanh)', gender: 'Nữ', tag: 'Điềm đạc / Rõ từ', desc: 'Giọng nữ trưởng thành tự nhiên, ngắt nghỉ liền mạch', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user-ninja' },
+            { id: 'Charon', name: '6. Tuấn Kiệt - Nam (Nam Trầm, Điềm Đạc)', gender: 'Nam', tag: 'Nam trưởng thành', desc: 'Giọng nam đứng tuổi, phát âm rành rọt chuẩn review', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user-shield' },
+            { id: 'Orus', name: '7. Gia Huy - Nam (Dứt Khoát, Điềm Đạc)', gender: 'Nam', tag: 'Đứng tuổi / Rõ chữ', desc: 'Giọng nam người lớn đọc liền 1 mạch vô cùng dứt khoát', sampleText: SAMPLE_TEXT_CUSTOM, icon: 'fa-user-astronaut' }
+        ];
+
+        let VOICES = JSON.parse(JSON.stringify(DEFAULT_VOICES));
+        let selectedVoiceId = 'Kore';
+        let renamingVoiceId = null;
+        let audioHistory = [];
+        const HISTORY_EXPIRATION_MS = 30 * 60 * 1000;
+
+        // DOM Elements
+        const ttsInput = document.getElementById('ttsInput');
+        const charCounter = document.getElementById('charCounter');
+        const voiceGrid = document.getElementById('voiceGrid');
+        const generateBtn = document.getElementById('generateBtn');
+        const historyList = document.getElementById('historyList');
+
+        // OCR & Quick Clear Elements
+        const ocrImageInput = document.getElementById('ocrImageInput');
+        const importImageBtn = document.getElementById('importImageBtn');
+        const importImageBtnText = document.getElementById('importImageBtnText');
+        const clearTextBtn = document.getElementById('clearTextBtn');
+        const ocrOverlay = document.getElementById('ocrOverlay');
+
+        // Player Elements
+        const playerPlaceholder = document.getElementById('playerPlaceholder');
+        const activePlayerContainer = document.getElementById('activePlayerContainer');
+        const mainAudioPlayer = document.getElementById('mainAudioPlayer');
+        const activeVoiceBadge = document.getElementById('activeVoiceBadge');
+        const activeVoiceName = document.getElementById('activeVoiceName');
+        const activeTextPreview = document.getElementById('activeTextPreview');
+        const downloadCapCutBtn = document.getElementById('downloadCapCutBtn');
+
+        // API Modal Elements
+        const apiModal = document.getElementById('apiModal');
+        const openApiModalBtn = document.getElementById('openApiModalBtn');
+        const closeApiModalBtn = document.getElementById('closeApiModalBtn');
+        const customApiKeyInput = document.getElementById('customApiKey');
+        const saveApiKeyBtn = document.getElementById('saveApiKeyBtn');
+        const clearApiKeyBtn = document.getElementById('clearApiKeyBtn');
+
+        // Rename Modal Elements
+        const renameModal = document.getElementById('renameModal');
+        const closeRenameModalBtn = document.getElementById('closeRenameModalBtn');
+        const cancelRenameBtn = document.getElementById('cancelRenameBtn');
+        const saveRenameBtn = document.getElementById('saveRenameBtn');
+        const renameVoiceInput = document.getElementById('renameVoiceInput');
+
+        window.addEventListener('DOMContentLoaded', () => {
+            loadCustomVoiceNames();
+            renderVoices();
+            loadHistoryFromStorage();
+            cleanExpiredHistory();
+            setInterval(cleanExpiredHistory, 30000);
+            
+            const savedKey = localStorage.getItem('gemini_tts_apikey');
+            if (savedKey) customApiKeyInput.value = savedKey;
+        });
+
+        // Helper: Get active API key
+        function getApiKey() {
+            const savedKey = localStorage.getItem('gemini_tts_apikey');
+            return savedKey || (typeof __gemini_api_key !== 'undefined' ? __gemini_api_key : "");
+        }
+
+        // Load & Save Custom Character Names
+        function loadCustomVoiceNames() {
+            try {
+                const storedNames = localStorage.getItem(CUSTOM_NAMES_STORAGE_KEY);
+                if (storedNames) {
+                    const nameMap = JSON.parse(storedNames);
+                    VOICES = DEFAULT_VOICES.map(v => ({
+                        ...v,
+                        name: nameMap[v.id] ? nameMap[v.id] : v.name
+                    }));
+                }
+            } catch (e) {
+                console.error("Lỗi đọc tên nhân vật tùy chỉnh:", e);
+            }
+        }
+
+        function saveCustomVoiceNames() {
+            const nameMap = {};
+            VOICES.forEach(v => {
+                nameMap[v.id] = v.name;
+            });
+            localStorage.setItem(CUSTOM_NAMES_STORAGE_KEY, JSON.stringify(nameMap));
+        }
+
+        // Render Character Cards with Muted Sage & Earth Clay Palette
+        function renderVoices() {
+            voiceGrid.innerHTML = '';
+            VOICES.forEach(voice => {
+                const isSelected = voice.id === selectedVoiceId;
+                const card = document.createElement('div');
+                card.className = `p-2.5 rounded-2xl border-2 cursor-pointer transition flex items-center justify-between gap-2 ${
+                    isSelected 
+                    ? 'border-[#526740] bg-[#E3ECD6] shadow-sm' 
+                    : 'border-[#C7D5B5] bg-[#FCFDF9] hover:border-[#8FA576]'
+                }`;
+                
+                const isFemale = voice.gender === 'Nữ';
+                const genderBadgeClass = isFemale ? 'bg-[#9E6B5B] text-[#FCFDF9]' : 'bg-[#526740] text-[#FCFDF9]';
+                const avatarClass = isFemale ? 'bg-[#EFE2DC] text-[#855546]' : 'bg-[#DCE5D0] text-[#3D4E2F]';
+
+                card.innerHTML = `
+                    <div class="flex items-center gap-2 min-w-0 flex-1" onclick="selectVoice('${voice.id}')">
+                        <div class="w-8 h-8 rounded-xl ${avatarClass} flex items-center justify-center shrink-0 text-sm">
+                            <i class="fa-solid ${voice.icon}"></i>
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <div class="flex items-center gap-1 mb-0.5">
+                                <span class="text-[9px] font-bold px-1.5 py-0.2 rounded-full shrink-0 ${genderBadgeClass}">${voice.gender}</span>
+                                <h4 class="text-xs font-bold text-[#353E2E] truncate" title="${voice.name}">${voice.name}</h4>
+                            </div>
+                            <p class="text-[10px] text-[#66725B] truncate">${voice.desc}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1 shrink-0">
+                        <button onclick="openRenameModal(event, '${voice.id}')" class="w-6 h-6 bg-[#E5EDD9] hover:bg-[#D3E0C0] text-[#3D4E2F] border border-[#9BB082] rounded-lg flex items-center justify-center text-[10px] transition" title="Đổi tên nhân vật">
+                            <i class="fa-solid fa-pencil"></i>
+                        </button>
+                        <button onclick="previewVoice(event, '${voice.id}')" class="px-2 py-1 bg-[#EFE5DC] hover:bg-[#E3D3C5] text-[#6F4B3E] border border-[#C8B2A2] text-[10px] font-bold rounded-lg flex items-center gap-1 transition" title="Nghe thử giọng này">
+                            <i class="fa-solid fa-volume-high"></i> Thử
+                        </button>
+                    </div>
+                `;
+
+                voiceGrid.appendChild(card);
+            });
+        }
+
+        window.selectVoice = function(id) {
+            selectedVoiceId = id;
+            renderVoices();
+        };
+
+        // Rename Character Modal Handlers
+        window.openRenameModal = function(event, voiceId) {
+            event.stopPropagation();
+            const voiceObj = VOICES.find(v => v.id === voiceId);
+            if (!voiceObj) return;
+
+            renamingVoiceId = voiceId;
+            renameVoiceInput.value = voiceObj.name;
+            renameModal.classList.remove('hidden');
+            renameModal.classList.add('flex');
+            setTimeout(() => {
+                renameVoiceInput.focus();
+                renameVoiceInput.select();
+            }, 50);
+        };
+
+        function closeRenameModal() {
+            renameModal.classList.add('hidden');
+            renameModal.classList.remove('flex');
+            renamingVoiceId = null;
+        }
+
+        closeRenameModalBtn.addEventListener('click', closeRenameModal);
+        cancelRenameBtn.addEventListener('click', closeRenameModal);
+
+        function confirmRename() {
+            if (!renamingVoiceId) return;
+            const newName = renameVoiceInput.value.trim();
+            if (!newName) {
+                showToast('Tên nhân vật không được để trống!', 'error');
+                return;
+            }
+            const voiceObj = VOICES.find(v => v.id === renamingVoiceId);
+            if (voiceObj) {
+                voiceObj.name = newName;
+                saveCustomVoiceNames();
+                renderVoices();
+                showToast(`Đã đổi tên thành "${newName}"!`, 'success');
+            }
+            closeRenameModal();
+        }
+
+        saveRenameBtn.addEventListener('click', confirmRename);
+        renameVoiceInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                confirmRename();
+            } else if (e.key === 'Escape') {
+                closeRenameModal();
+            }
+        });
+
+        // Quick Clear Text Button
+        function updateCharCounter() {
+            charCounter.textContent = `${ttsInput.value.length} ký tự`;
+        }
+
+        ttsInput.addEventListener('input', updateCharCounter);
+
+        clearTextBtn.addEventListener('click', () => {
+            if (!ttsInput.value) {
+                showToast('Ô kịch bản đang trống rồi!', 'info');
+                return;
+            }
+            ttsInput.value = '';
+            updateCharCounter();
+            ttsInput.focus();
+            showToast('Đã xóa sạch nội dung kịch bản!', 'success');
+        });
+
+        // Image OCR (File Upload & Paste Ctrl+V) using Gemini 2.5 Flash
+        importImageBtn.addEventListener('click', () => {
+            ocrImageInput.click();
+        });
+
+        ocrImageInput.addEventListener('change', async (e) => {
+            const file = e.target.files?.[0];
+            if (file) {
+                await processImageToText(file);
+                ocrImageInput.value = ''; // Reset input so same image can be re-selected
+            }
+        });
+
+        // Support Ctrl+V pasting image anywhere on page or inside textarea
+        document.addEventListener('paste', async (e) => {
+            const items = e.clipboardData?.items;
+            if (!items) return;
+
+            for (let i = 0; i < items.length; i++) {
+                if (items[i].type.indexOf('image') !== -1) {
+                    e.preventDefault();
+                    const blob = items[i].getAsFile();
+                    if (blob) {
+                        await processImageToText(blob);
+                    }
+                    break;
+                }
+            }
+        });
+
+        async function processImageToText(file) {
+            const apiKey = getApiKey();
+            if (!apiKey) {
+                apiModal.classList.remove('hidden');
+                apiModal.classList.add('flex');
+                showToast('Vui lòng nhập API Key để sử dụng tính năng lấy chữ từ ảnh!', 'error');
+                return;
+            }
+
+            // Show loading states
+            ocrOverlay.classList.remove('hidden');
+            importImageBtn.disabled = true;
+            importImageBtnText.textContent = 'Đang quét...';
+            showToast('Đang trích xuất văn bản từ hình ảnh...', 'info');
+
+            try {
+                const base64Data = await fileToBase64(file);
+                const mimeType = file.type || 'image/png';
+
+                const prompt = "Hãy trích xuất chính xác toàn bộ nội dung văn bản tiếng Việt chính có trong hình ảnh này để làm kịch bản đọc. Bỏ qua hoàn toàn các chi tiết giao diện thừa như giờ trên thanh trạng thái điện thoại, phần trăm pin, cột sóng, nút thích/bình luận/chia sẻ, thanh tìm kiếm hoặc chữ ký giao diện mạng xã hội (Threads, TikTok, Facebook). Chỉ trả về duy nhất phần nội dung văn bản thuần túy, giữ nguyên dấu câu tự nhiên, không thêm lời bình luận hay định dạng markdown.";
+
+                const payload = {
+                    contents: [{
+                        role: "user",
+                        parts: [
+                            { text: prompt },
+                            {
+                                inlineData: {
+                                    mimeType: mimeType,
+                                    data: base64Data
+                                }
+                            }
+                        ]
+                    }]
+                };
+
+                // Danh sách các model hỗ trợ nhận diện hình ảnh (tự động thử model tiếp theo nếu gặp lỗi 404)
+                const ocrModels = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash-latest', 'gemini-1.5-flash'];
+                let response = null;
+                let lastErrorMsg = '';
+
+                for (const modelName of ocrModels) {
+                    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${apiKey}`;
+                    response = await fetchWithRetry(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        break;
+                    }
+
+                    if (response.status === 400 || response.status === 403) {
+                        throw new Error('API Key không hợp lệ hoặc chưa kích hoạt. Vui lòng kiểm tra lại!');
+                    }
+
+                    // Nếu model trả về 404 (không tìm thấy hoặc chưa mở quyền), thử model kế tiếp
+                    if (response.status === 404) {
+                        lastErrorMsg = `Model ${modelName} không khả dụng (404)`;
+                        continue;
+                    }
+
+                    throw new Error(`Lỗi quét ảnh (${response.status})`);
+                }
+
+                if (!response || !response.ok) {
+                    throw new Error(lastErrorMsg || 'Không tìm thấy model OCR khả dụng cho API Key này!');
+                }
+
+                const result = await response.json();
+                const extractedText = result?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+
+                if (extractedText) {
+                    const currentVal = ttsInput.value.trim();
+                    ttsInput.value = currentVal ? `${currentVal}\n\n${extractedText}` : extractedText;
+                    updateCharCounter();
+                    showToast('Đã trích xuất văn bản từ ảnh thành công!', 'success');
+                } else {
+                    showToast('Không tìm thấy nội dung văn bản rõ ràng trong ảnh này!', 'error');
+                }
+            } catch (err) {
+                console.error('OCR Error:', err);
+                showToast(err.message || 'Không thể đọc chữ từ ảnh. Vui lòng thử lại!', 'error');
+            } finally {
+                ocrOverlay.classList.add('hidden');
+                importImageBtn.disabled = false;
+                importImageBtnText.textContent = 'Nhập ảnh lấy chữ';
+            }
+        }
+
+        function fileToBase64(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => {
+                    const dataUrl = reader.result;
+                    const base64 = dataUrl.split(',')[1];
+                    resolve(base64);
+                };
+                reader.onerror = error => reject(error);
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // Exponential backoff fetch helper
+        async function fetchWithRetry(url, options, maxRetries = 3) {
+            let delay = 1000;
+            for (let attempt = 0; attempt <= maxRetries; attempt++) {
+                const response = await fetch(url, options);
+                if (response.status !== 429 && response.status < 500) {
+                    return response;
+                }
+                if (attempt === maxRetries) {
+                    return response;
+                }
+                await new Promise(res => setTimeout(res, delay));
+                delay *= 2;
+            }
+        }
+
+        // Preview Voice
+        window.previewVoice = async function(event, voiceId) {
+            event.stopPropagation();
+            const voiceObj = VOICES.find(v => v.id === voiceId);
+            if (!voiceObj) return;
+
+            showToast(`Đang phát giọng thử: ${voiceObj.name}...`, 'info');
+            try {
+                await generateSpeechInternal(voiceObj.sampleText, voiceObj, true);
+            } catch (err) {
+                showToast(err.message || 'Vui lòng cấu hình API Key để nghe thử!', 'error');
+            }
+        };
+
+        // API Key Modal Handlers
+        openApiModalBtn.addEventListener('click', () => {
+            apiModal.classList.remove('hidden');
+            apiModal.classList.add('flex');
+        });
+        closeApiModalBtn.addEventListener('click', () => {
+            apiModal.classList.add('hidden');
+            apiModal.classList.remove('flex');
+        });
+        
+        saveApiKeyBtn.addEventListener('click', () => {
+            const key = customApiKeyInput.value.trim();
+            if (key) {
+                localStorage.setItem('gemini_tts_apikey', key);
+                showToast('Đã lưu API Key thành công!', 'success');
+            } else {
+                localStorage.removeItem('gemini_tts_apikey');
+                showToast('Đã xóa API Key.', 'info');
+            }
+            apiModal.classList.add('hidden');
+            apiModal.classList.remove('flex');
+        });
+
+        clearApiKeyBtn.addEventListener('click', () => {
+            customApiKeyInput.value = '';
+            localStorage.removeItem('gemini_tts_apikey');
+            showToast('Đã xóa API Key.', 'info');
+        });
+
+        // Toast Notification with Muted Palette
+        function showToast(msg, type = 'success') {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMsg');
+            const toastIcon = document.getElementById('toastIcon');
+
+            toastMsg.textContent = msg;
+            if (type === 'success') {
+                toast.className = 'fixed bottom-5 right-5 cute-card border-[#6B8256] bg-[#F7F9F4] px-4 py-3 rounded-2xl flex items-center gap-2.5 shadow-xl text-xs md:text-sm font-bold z-50 transition-all duration-300';
+                toastIcon.className = 'fa-solid fa-circle-check text-[#526740] text-lg';
+            } else if (type === 'info') {
+                toast.className = 'fixed bottom-5 right-5 cute-card border-[#8FA576] bg-[#F7F9F4] px-4 py-3 rounded-2xl flex items-center gap-2.5 shadow-xl text-xs md:text-sm font-bold z-50 transition-all duration-300';
+                toastIcon.className = 'fa-solid fa-circle-info text-[#637850] text-lg';
+            } else {
+                toast.className = 'fixed bottom-5 right-5 cute-card border-[#9E6B5B] bg-[#FBF7F5] px-4 py-3 rounded-2xl flex items-center gap-2.5 shadow-xl text-xs md:text-sm font-bold z-50 transition-all duration-300';
+                toastIcon.className = 'fa-solid fa-triangle-exclamation text-[#9E6B5B] text-lg';
+            }
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3500);
+        }
+
+        // Core TTS Generation Logic
+        async function generateSpeechInternal(text, voiceObj, isPreview = false) {
+            const cleanText = text.trim();
+            const apiKey = getApiKey();
+            
+            if (!apiKey) {
+                apiModal.classList.remove('hidden');
+                apiModal.classList.add('flex');
+                throw new Error('Vui lòng nhập API Key của bạn để sử dụng!');
+            }
+
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: cleanText }] }],
+                generationConfig: {
+                    responseModalities: ["AUDIO"],
+                    speechConfig: {
+                        voiceConfig: { prebuiltVoiceConfig: { voiceName: voiceObj.id } }
+                    }
+                }
+            };
+
+            let response;
+            try {
+                response = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+            } catch (networkErr) {
+                throw new Error("Lỗi kết nối mạng. Vui lòng kiểm tra lại đường truyền internet!");
+            }
+
+            if (!response.ok) {
+                if (response.status === 400 || response.status === 403) {
+                    throw new Error('API Key không hợp lệ hoặc chưa kích hoạt. Vui lòng kiểm tra lại!');
+                }
+                throw new Error(`Lỗi khởi tạo giọng nói (${response.status})`);
+            }
+
+            const result = await response.json();
+            const part = result?.candidates?.[0]?.content?.parts?.[0];
+            const audioData = part?.inlineData?.data;
+            const mimeType = part?.inlineData?.mimeType || "audio/L16;rate=24000";
+
+            if (audioData) {
+                let sampleRate = 24000;
+                const rateMatch = mimeType.match(/rate=(\d+)/);
+                if (rateMatch && rateMatch[1]) {
+                    sampleRate = parseInt(rateMatch[1], 10);
+                }
+
+                const pcmBuffer = base64ToArrayBuffer(audioData);
+                const pcm16Data = new Int16Array(pcmBuffer);
+                
+                const acceleratedSampleRate = Math.round(sampleRate * 1.15);
+                const wavBlob = pcmToWav(pcm16Data, acceleratedSampleRate);
+                const audioUrl = URL.createObjectURL(wavBlob);
+
+                updateActivePlayer(audioUrl, voiceObj, cleanText);
+
+                if (!isPreview) {
+                    addHistoryItem({
+                        id: Date.now().toString(),
+                        voice: { ...voiceObj },
+                        text: cleanText,
+                        audioUrl: audioUrl,
+                        timestamp: Date.now()
+                    });
+                }
+
+                return audioUrl;
+            } else {
+                throw new Error('Dữ liệu âm thanh phản hồi bị trống. Hãy thử lại giọng khác!');
+            }
+        }
+
+        generateBtn.addEventListener('click', async () => {
+            const text = ttsInput.value.trim();
+            if (!text) {
+                showToast('Vui lòng nhập kịch bản!', 'error');
+                return;
+            }
+
+            const voiceObj = VOICES.find(v => v.id === selectedVoiceId);
+
+            generateBtn.disabled = true;
+            generateBtn.innerHTML = `<i class="fa-solid fa-spinner animate-spin"></i> Đang đọc...`;
+
+            try {
+                await generateSpeechInternal(text, voiceObj, false);
+                showToast('Tạo giọng đọc thành công và đã lưu vào lịch sử!', 'success');
+            } catch (err) {
+                console.error(err);
+                showToast(err.message || 'Không thể tạo âm thanh. Thử lại sau ít phút!', 'error');
+            } finally {
+                generateBtn.disabled = false;
+                generateBtn.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i> Tạo Giọng Nói Ngay!`;
+            }
+        });
+
+        function updateActivePlayer(url, voice, text) {
+            playerPlaceholder.classList.add('hidden');
+            activePlayerContainer.classList.remove('hidden');
+            activePlayerContainer.classList.add('flex');
+
+            mainAudioPlayer.src = url;
+            mainAudioPlayer.load();
+            mainAudioPlayer.play().catch(e => console.log("Auto-play blocked:", e));
+
+            activeVoiceBadge.textContent = voice.gender;
+            activeVoiceBadge.className = voice.gender === 'Nữ' 
+                ? 'bg-[#9E6B5B] text-[#FCFDF9] text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0'
+                : 'bg-[#526740] text-[#FCFDF9] text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0';
+
+            activeVoiceName.textContent = voice.name;
+            activeTextPreview.textContent = `"${text}"`;
+
+            downloadCapCutBtn.href = url;
+            downloadCapCutBtn.download = `namkhanh_${voice.id}_${Date.now()}.wav`;
+        }
+
+        function addHistoryItem(item) {
+            audioHistory.unshift(item);
+            saveHistoryToStorage();
+            renderHistoryUI();
+        }
+
+        function renderHistoryUI() {
+            historyList.innerHTML = '';
+
+            if (audioHistory.length === 0) {
+                historyList.innerHTML = `
+                    <div class="text-center py-6 text-[#6E7A63] text-xs">
+                        Chưa có lịch sử. Âm thanh chính thức sẽ được lưu tự động trong 30 phút.
+                    </div>
+                `;
+                return;
+            }
+
+            const now = Date.now();
+
+            audioHistory.forEach(item => {
+                const timeLeftMs = HISTORY_EXPIRATION_MS - (now - item.timestamp);
+                const minutesLeft = Math.max(0, Math.ceil(timeLeftMs / 60000));
+
+                const div = document.createElement('div');
+                div.className = 'p-3 bg-[#FCFDF9] rounded-2xl border border-[#B5C69E] flex items-center justify-between gap-2 hover:border-[#6B8256] transition shadow-sm';
+
+                div.innerHTML = `
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="text-[9px] font-bold px-1.5 py-0.2 rounded-full truncate max-w-[160px] ${item.voice.gender === 'Nữ' ? 'bg-[#EFE2DC] text-[#855546]' : 'bg-[#DCE5D0] text-[#3D4E2F]'}">
+                                ${item.voice.name}
+                            </span>
+                            <span class="text-[10px] text-[#738067] flex items-center gap-1 shrink-0">
+                                <i class="fa-regular fa-clock"></i> còn ${minutesLeft} phút
+                            </span>
+                        </div>
+                        <p class="text-xs text-[#3B4433] truncate font-medium">${item.text}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        ${item.audioUrl ? `
+                        <button onclick="playHistoryItem('${item.id}')" class="w-7 h-7 bg-[#EFE5DC] hover:bg-[#E3D3C5] text-[#6F4B3E] border border-[#C8B2A2] rounded-xl flex items-center justify-center text-xs transition" title="Nghe lại">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+                        <a href="${item.audioUrl}" download="namkhanh_${item.voice.id}.wav" class="w-7 h-7 bg-[#E5EDD9] hover:bg-[#D3E0C0] text-[#3D4E2F] border border-[#9BB082] rounded-xl flex items-center justify-center text-xs transition" title="Tải về CapCut">
+                            <i class="fa-solid fa-download"></i>
+                        </a>` : `<span class="text-[10px] text-[#78846D] italic">Đã hết phiên</span>`}
+                    </div>
+                `;
+
+                historyList.appendChild(div);
+            });
+        }
+
+        window.playHistoryItem = function(id) {
+            const item = audioHistory.find(h => h.id === id);
+            if (item && item.audioUrl) {
+                updateActivePlayer(item.audioUrl, item.voice, item.text);
+            }
+        };
+
+        function cleanExpiredHistory() {
+            const now = Date.now();
+            const initialLen = audioHistory.length;
+            audioHistory = audioHistory.filter(item => (now - item.timestamp) < HISTORY_EXPIRATION_MS);
+
+            if (audioHistory.length !== initialLen) {
+                saveHistoryToStorage();
+                renderHistoryUI();
+            }
+        }
+
+        function saveHistoryToStorage() {
+            const cleanStorage = audioHistory.map(h => ({
+                id: h.id,
+                voice: h.voice,
+                text: h.text,
+                timestamp: h.timestamp
+            }));
+            localStorage.setItem('threads_tts_history', JSON.stringify(cleanStorage));
+        }
+
+        function loadHistoryFromStorage() {
+            try {
+                const stored = localStorage.getItem('threads_tts_history');
+                if (stored) {
+                    const parsed = JSON.parse(stored);
+                    const now = Date.now();
+                    audioHistory = parsed.filter(item => (now - item.timestamp) < HISTORY_EXPIRATION_MS);
+                    renderHistoryUI();
+                }
+            } catch (e) {
+                console.error("Lỗi đọc lịch sử", e);
+            }
+        }
+
+        function base64ToArrayBuffer(base64) {
+            const binaryString = atob(base64);
+            const len = binaryString.length;
+            const bytes = new Uint8Array(len);
+            for (let i = 0; i < len; i++) {
+                bytes[i] = binaryString.charCodeAt(i);
+            }
+            return bytes.buffer;
+        }
+
+        function pcmToWav(pcm16Array, sampleRate = 24000) {
+            const numChannels = 1;
+            const bytesPerSample = 2;
+            const dataSize = pcm16Array.length * bytesPerSample;
+            const buffer = new ArrayBuffer(44 + dataSize);
+            const view = new DataView(buffer);
+
+            writeString(view, 0, 'RIFF');
+            view.setUint32(4, 36 + dataSize, true);
+            writeString(view, 8, 'WAVE');
+            writeString(view, 12, 'fmt ');
+            view.setUint32(16, 16, true);
+            view.setUint16(20, 1, true);
+            view.setUint16(22, numChannels, true);
+            view.setUint32(24, sampleRate, true);
+            view.setUint32(28, sampleRate * numChannels * bytesPerSample, true);
+            view.setUint16(32, numChannels * bytesPerSample, true);
+            view.setUint16(34, 16, true);
+            writeString(view, 36, 'data');
+            view.setUint32(40, dataSize, true);
+
+            let offset = 44;
+            for (let i = 0; i < pcm16Array.length; i++, offset += 2) {
+                view.setInt16(offset, pcm16Array[i], true);
+            }
+
+            return new Blob([buffer], { type: 'audio/wav' });
+        }
+
+        function writeString(view, offset, string) {
+            for (let i = 0; i < string.length; i++) {
+                view.setUint8(offset + i, string.charCodeAt(i));
+            }
+        }
+    </script>
+</body>
+</html>
